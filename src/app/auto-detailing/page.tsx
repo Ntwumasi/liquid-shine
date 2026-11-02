@@ -223,7 +223,7 @@ export default function AutoDetailingPage() {
     },
     {
       id: 'wash-vacuum',
-      name: "Wash n Vacuum",
+      name: "Maintenance Wash and Vacuum",
       description: "This is a basic detail package. No Cleaning of the interior occurs (stain removal, scuffs etc.). Designed for those vehicles that need maintenance or for those cars that don't need a full detail.",
       exteriorIncludes: [
         "Basic Exterior wash",

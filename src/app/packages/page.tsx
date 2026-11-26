@@ -31,7 +31,7 @@ export default function PackagesPage() {
       {
         name: "Express Package",
         tagline: "Quick refresh for well-maintained vehicles",
-        price: "Starting at $175",
+        price: "Starting at $215",
         features: [
           "Exterior hand wash & dry",
           "Clay bar treatment",
